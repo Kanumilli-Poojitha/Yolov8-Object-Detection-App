@@ -1,0 +1,9 @@
+fastapi==0.115.2
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+ultralytics==8.3.23
+Pillow==11.0.0
+numpy<2
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.2.2+cpu
+torchvision==0.17.2+cpu
