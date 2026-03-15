@@ -1,0 +1,19 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Model artifacts
+models/*.pt
+
+# Output artifacts
+output/*.jpg
+output/*.jpeg
+output/*.png
+
+# IDE/system files
+.DS_Store
+Thumbs.db
+.vscode/
